@@ -45,3 +45,29 @@ npm run preview
 - The first version uses a simple interval/accuracy foundation. Production spaced repetition should add per-item due dates, response-time tracking, confidence ratings and a tested scheduling algorithm.
 - The uploaded UPI QR image is copied as `public/upi-qr.png`. Test it with multiple UPI apps and verify the recipient details before publishing.
 - Add a privacy notice before public launch, explaining local storage and backup behaviour.
+
+
+## Latest UX update
+
+- Maths memorization cards now use a two-handle range selector (start and end). Only questions inside that memorized range enter a session.
+- The global content selector now filters dashboard library progress, learning cards and word lists, analytics coverage and selected-item statistics, revision counts, practice, flashcards and the mistake bank.
+- The Workspace / current-page breadcrumb has been removed.
+- Reduced card padding, grid gaps and vertical spacing while retaining touch-friendly controls.
+
+
+## Word Power Made Easy course
+
+The vocabulary library includes a session-first course for all 47 numbered sessions in the supplied edition. Sessions 18, 38 and 47 are cumulative checkpoints. The initial course bank contains 194 selected core vocabulary entries across the 44 learning sessions (the remaining three are comprehensive checkpoints). Each entry contains a concise paraphrased meaning, word-origin/memory cue and original example sentence, plus a learn / active-recall / multiple-choice practice flow. This is a curated first pass rather than every related word and exercise printed in the full book. Learners mark individual words as learned; only those learned words enter the global vocabulary practice and revision pool. Progress is stored in localStorage and included in the JSON backup.
+
+The session sequence follows the uploaded book's contents. The in-app explanations and examples are concise study notes, not a verbatim reproduction of the book.
+
+
+## Latest UX update
+
+- The top content selector and theme control stay aligned to the right on desktop.
+- Word Power Made Easy word learning can be toggled per word: mark learned / mark unlearned.
+- Learning progress is counted from individual word IDs; completing a session does not automatically mark every word learned.
+- Removed the redundant study instruction callout from the word card.
+- Practice includes a dedicated Word Power session-test builder where multiple numbered sessions can be selected.
+- Custom tests support four formats: four-option multiple choice, true/false, matching, and typed one-word/numeric answers.
+- Maths topic cards can launch a topic-specific test using the same formats.
